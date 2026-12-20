@@ -1,8 +1,6 @@
 # Feature-Based Architecture Solution Template
-<hr>
 
 # Getting started
-<hr>
 
 ## Prerequisites
 
